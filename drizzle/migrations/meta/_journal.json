@@ -1,5 +1,13 @@
 {
   "version": "7",
   "dialect": "postgresql",
-  "entries": []
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1790938986431,
+      "tag": "0000_create_smart_mum_profiles_and_saved_data",
+      "breakpoints": true
+    }
+  ]
 }
