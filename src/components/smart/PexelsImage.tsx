@@ -34,6 +34,7 @@ export function PexelsImage({ query, className = "", alt }: { query: string; cla
   useEffect(() => {
     setPhoto(localPhoto)
     setFailed(false)
+    if (localPhoto) return
     const controller = new AbortController()
     fetch(`/api/pexels?query=${encodeURIComponent(query)}&orientation=landscape&per_page=8`, { signal: controller.signal })
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error("image unavailable"))))
