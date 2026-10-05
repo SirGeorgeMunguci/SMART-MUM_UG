@@ -1,13 +1,13 @@
 import { Link, useNavigate, useRouterState } from "@tanstack/react-router"
 import { Baby, ChevronDown, Heart, Menu, Search, ShoppingBag, UserRound, X } from "lucide-react"
-import { useEffect, useState } from "react"
+import { useEffect, useState, type ReactNode } from "react"
 import { Button } from "@/components/ui/button"
 import { mainNav, moreNav } from "@/config/site"
 import { supabase } from "@/integrations/supabase/client"
 
-type UserInfo = { email?: string } | null
+type UserInfo = { email: string | undefined } | null
 
-export function SiteShell({ children }: { children: React.ReactNode }) {
+export function SiteShell({ children }: { children: ReactNode }) {
   const [open, setOpen] = useState(false)
   const [moreOpen, setMoreOpen] = useState(false)
   const [user, setUser] = useState<UserInfo>(null)
