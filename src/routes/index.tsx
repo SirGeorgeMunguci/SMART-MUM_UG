@@ -31,7 +31,7 @@ function HomePage() {
   ] as const
   return <>
     <section className="hero-band"><div className="page-shell hero-grid">
-      <div className="relative"><div className="hero-orbit"/><PexelsImage query="pregnant African woman silhouette portrait" alt="Expecting African mother" className="hero-photo"/><div className="hero-note"><Baby/><span>Made for Uganda’s growing families</span></div></div>
+      <div className="relative"><PexelsImage query="pregnant African woman silhouette portrait" alt="Expecting African mother" className="hero-photo"/><div className="hero-note"><Baby/><span>Made for Uganda’s growing families</span></div></div>
       <div className="hero-copy"><p className="eyebrow">Your journey starts here</p><h1>Getting Pregnant</h1><p>Understand how long it can take, when you may be ovulating, and the small steps that help you prepare your body, relationship and finances.</p><div className="flex flex-wrap gap-3"><Button size="lg" onClick={() => document.getElementById("tools")?.scrollIntoView({ behavior:"smooth" })}>Try a free tool</Button><Button variant="outline" size="lg">Explore expert guidance</Button></div><div className="trust-row"><span>✓ Uganda-focused</span><span>✓ Expert-reviewed</span><span>✓ Private by design</span></div></div>
     </div></section>
     <section id="tools" className="page-shell section-space"><SectionHeading eyebrow="Plan with confidence" title="Getting Pregnant tools" copy="Simple, private tools that turn dates and questions into a clearer next step."/><div className="tool-grid">{tools.map(([Icon,title,text])=><ToolCard key={title} icon={Icon} title={title} text={text} onClick={()=>setTool(title)}/>)}</div>
