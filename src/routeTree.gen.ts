@@ -10,8 +10,21 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
 import { Route as AuthRouteImport } from './routes/auth'
+import { Route as BabyCenterRouteImport } from './routes/baby-center'
+import { Route as BabyNamesRouteImport } from './routes/baby-names'
+import { Route as BabyProductsRouteImport } from './routes/baby-products'
+import { Route as BabytrackRouteImport } from './routes/babytrack'
+import { Route as DaddysWalletRouteImport } from './routes/daddys-wallet'
+import { Route as FamilyRouteImport } from './routes/family'
+import { Route as HealthRouteImport } from './routes/health'
+import { Route as HospitalMappingRouteImport } from './routes/hospital-mapping'
+import { Route as ParentToolkitRouteImport } from './routes/parent-toolkit'
+import { Route as PregnancyRouteImport } from './routes/pregnancy'
 import { Route as ProfileRouteImport } from './routes/profile'
+import { Route as SellerRouteImport } from './routes/seller'
+import { Route as TransportRouteImport } from './routes/transport'
 import { Route as ApiPexelsRouteImport } from './routes/api/pexels'
 
 const IndexRoute = IndexRouteImport.update({
@@ -19,14 +32,79 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AuthRoute = AuthRouteImport.update({
   id: '/auth',
   path: '/auth',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BabyCenterRoute = BabyCenterRouteImport.update({
+  id: '/baby-center',
+  path: '/baby-center',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BabyNamesRoute = BabyNamesRouteImport.update({
+  id: '/baby-names',
+  path: '/baby-names',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BabyProductsRoute = BabyProductsRouteImport.update({
+  id: '/baby-products',
+  path: '/baby-products',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BabytrackRoute = BabytrackRouteImport.update({
+  id: '/babytrack',
+  path: '/babytrack',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DaddysWalletRoute = DaddysWalletRouteImport.update({
+  id: '/daddys-wallet',
+  path: '/daddys-wallet',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FamilyRoute = FamilyRouteImport.update({
+  id: '/family',
+  path: '/family',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HealthRoute = HealthRouteImport.update({
+  id: '/health',
+  path: '/health',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HospitalMappingRoute = HospitalMappingRouteImport.update({
+  id: '/hospital-mapping',
+  path: '/hospital-mapping',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ParentToolkitRoute = ParentToolkitRouteImport.update({
+  id: '/parent-toolkit',
+  path: '/parent-toolkit',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PregnancyRoute = PregnancyRouteImport.update({
+  id: '/pregnancy',
+  path: '/pregnancy',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ProfileRoute = ProfileRouteImport.update({
   id: '/profile',
   path: '/profile',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SellerRoute = SellerRouteImport.update({
+  id: '/seller',
+  path: '/seller',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TransportRoute = TransportRouteImport.update({
+  id: '/transport',
+  path: '/transport',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiPexelsRoute = ApiPexelsRouteImport.update({
@@ -37,35 +115,139 @@ const ApiPexelsRoute = ApiPexelsRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
   '/auth': typeof AuthRoute
+  '/baby-center': typeof BabyCenterRoute
+  '/baby-names': typeof BabyNamesRoute
+  '/baby-products': typeof BabyProductsRoute
+  '/babytrack': typeof BabytrackRoute
+  '/daddys-wallet': typeof DaddysWalletRoute
+  '/family': typeof FamilyRoute
+  '/health': typeof HealthRoute
+  '/hospital-mapping': typeof HospitalMappingRoute
+  '/parent-toolkit': typeof ParentToolkitRoute
+  '/pregnancy': typeof PregnancyRoute
   '/profile': typeof ProfileRoute
+  '/seller': typeof SellerRoute
+  '/transport': typeof TransportRoute
   '/api/pexels': typeof ApiPexelsRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
   '/auth': typeof AuthRoute
+  '/baby-center': typeof BabyCenterRoute
+  '/baby-names': typeof BabyNamesRoute
+  '/baby-products': typeof BabyProductsRoute
+  '/babytrack': typeof BabytrackRoute
+  '/daddys-wallet': typeof DaddysWalletRoute
+  '/family': typeof FamilyRoute
+  '/health': typeof HealthRoute
+  '/hospital-mapping': typeof HospitalMappingRoute
+  '/parent-toolkit': typeof ParentToolkitRoute
+  '/pregnancy': typeof PregnancyRoute
   '/profile': typeof ProfileRoute
+  '/seller': typeof SellerRoute
+  '/transport': typeof TransportRoute
   '/api/pexels': typeof ApiPexelsRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
   '/auth': typeof AuthRoute
+  '/baby-center': typeof BabyCenterRoute
+  '/baby-names': typeof BabyNamesRoute
+  '/baby-products': typeof BabyProductsRoute
+  '/babytrack': typeof BabytrackRoute
+  '/daddys-wallet': typeof DaddysWalletRoute
+  '/family': typeof FamilyRoute
+  '/health': typeof HealthRoute
+  '/hospital-mapping': typeof HospitalMappingRoute
+  '/parent-toolkit': typeof ParentToolkitRoute
+  '/pregnancy': typeof PregnancyRoute
   '/profile': typeof ProfileRoute
+  '/seller': typeof SellerRoute
+  '/transport': typeof TransportRoute
   '/api/pexels': typeof ApiPexelsRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/auth' | '/profile' | '/api/pexels'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/auth'
+    | '/baby-center'
+    | '/baby-names'
+    | '/baby-products'
+    | '/babytrack'
+    | '/daddys-wallet'
+    | '/family'
+    | '/health'
+    | '/hospital-mapping'
+    | '/parent-toolkit'
+    | '/pregnancy'
+    | '/profile'
+    | '/seller'
+    | '/transport'
+    | '/api/pexels'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/auth' | '/profile' | '/api/pexels'
-  id: '__root__' | '/' | '/auth' | '/profile' | '/api/pexels'
+  to:
+    | '/'
+    | '/about'
+    | '/auth'
+    | '/baby-center'
+    | '/baby-names'
+    | '/baby-products'
+    | '/babytrack'
+    | '/daddys-wallet'
+    | '/family'
+    | '/health'
+    | '/hospital-mapping'
+    | '/parent-toolkit'
+    | '/pregnancy'
+    | '/profile'
+    | '/seller'
+    | '/transport'
+    | '/api/pexels'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/auth'
+    | '/baby-center'
+    | '/baby-names'
+    | '/baby-products'
+    | '/babytrack'
+    | '/daddys-wallet'
+    | '/family'
+    | '/health'
+    | '/hospital-mapping'
+    | '/parent-toolkit'
+    | '/pregnancy'
+    | '/profile'
+    | '/seller'
+    | '/transport'
+    | '/api/pexels'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
   AuthRoute: typeof AuthRoute
+  BabyCenterRoute: typeof BabyCenterRoute
+  BabyNamesRoute: typeof BabyNamesRoute
+  BabyProductsRoute: typeof BabyProductsRoute
+  BabytrackRoute: typeof BabytrackRoute
+  DaddysWalletRoute: typeof DaddysWalletRoute
+  FamilyRoute: typeof FamilyRoute
+  HealthRoute: typeof HealthRoute
+  HospitalMappingRoute: typeof HospitalMappingRoute
+  ParentToolkitRoute: typeof ParentToolkitRoute
+  PregnancyRoute: typeof PregnancyRoute
   ProfileRoute: typeof ProfileRoute
+  SellerRoute: typeof SellerRoute
+  TransportRoute: typeof TransportRoute
   ApiPexelsRoute: typeof ApiPexelsRoute
 }
 
@@ -78,6 +260,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/auth': {
       id: '/auth'
       path: '/auth'
@@ -85,11 +274,95 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/baby-center': {
+      id: '/baby-center'
+      path: '/baby-center'
+      fullPath: '/baby-center'
+      preLoaderRoute: typeof BabyCenterRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/baby-names': {
+      id: '/baby-names'
+      path: '/baby-names'
+      fullPath: '/baby-names'
+      preLoaderRoute: typeof BabyNamesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/baby-products': {
+      id: '/baby-products'
+      path: '/baby-products'
+      fullPath: '/baby-products'
+      preLoaderRoute: typeof BabyProductsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/babytrack': {
+      id: '/babytrack'
+      path: '/babytrack'
+      fullPath: '/babytrack'
+      preLoaderRoute: typeof BabytrackRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/daddys-wallet': {
+      id: '/daddys-wallet'
+      path: '/daddys-wallet'
+      fullPath: '/daddys-wallet'
+      preLoaderRoute: typeof DaddysWalletRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/family': {
+      id: '/family'
+      path: '/family'
+      fullPath: '/family'
+      preLoaderRoute: typeof FamilyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/health': {
+      id: '/health'
+      path: '/health'
+      fullPath: '/health'
+      preLoaderRoute: typeof HealthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/hospital-mapping': {
+      id: '/hospital-mapping'
+      path: '/hospital-mapping'
+      fullPath: '/hospital-mapping'
+      preLoaderRoute: typeof HospitalMappingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/parent-toolkit': {
+      id: '/parent-toolkit'
+      path: '/parent-toolkit'
+      fullPath: '/parent-toolkit'
+      preLoaderRoute: typeof ParentToolkitRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pregnancy': {
+      id: '/pregnancy'
+      path: '/pregnancy'
+      fullPath: '/pregnancy'
+      preLoaderRoute: typeof PregnancyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/profile': {
       id: '/profile'
       path: '/profile'
       fullPath: '/profile'
       preLoaderRoute: typeof ProfileRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/seller': {
+      id: '/seller'
+      path: '/seller'
+      fullPath: '/seller'
+      preLoaderRoute: typeof SellerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/transport': {
+      id: '/transport'
+      path: '/transport'
+      fullPath: '/transport'
+      preLoaderRoute: typeof TransportRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/pexels': {
@@ -104,8 +377,21 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
   AuthRoute: AuthRoute,
+  BabyCenterRoute: BabyCenterRoute,
+  BabyNamesRoute: BabyNamesRoute,
+  BabyProductsRoute: BabyProductsRoute,
+  BabytrackRoute: BabytrackRoute,
+  DaddysWalletRoute: DaddysWalletRoute,
+  FamilyRoute: FamilyRoute,
+  HealthRoute: HealthRoute,
+  HospitalMappingRoute: HospitalMappingRoute,
+  ParentToolkitRoute: ParentToolkitRoute,
+  PregnancyRoute: PregnancyRoute,
   ProfileRoute: ProfileRoute,
+  SellerRoute: SellerRoute,
+  TransportRoute: TransportRoute,
   ApiPexelsRoute: ApiPexelsRoute,
 }
 export const routeTree = rootRouteImport
