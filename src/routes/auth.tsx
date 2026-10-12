@@ -53,7 +53,7 @@ function AuthPage() {
     e.preventDefault()
     setError(null); setInfo(null)
     const parsed = credSchema.safeParse({ email, password })
-    if (!parsed.success) { setError(parsed.error.issues[0].message); return }
+    if (!parsed.success) { setError(parsed.error.issues[0]?.message ?? "Check your details."); return }
     setBusy(true)
     try {
       const { email: em, password: pw } = parsed.data
