@@ -8,6 +8,13 @@
       "when": 1790938986431,
       "tag": "0000_create_smart_mum_profiles_and_saved_data",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1791793769801,
+      "tag": "0001_add_wallet_transport_seller_tools",
+      "breakpoints": true
     }
   ]
 }
