@@ -110,6 +110,168 @@ export type Database = {
         }
         Relationships: []
       }
+      seller_orders: {
+        Row: {
+          created_at: string
+          customer_name: string
+          id: string
+          item_name: string
+          quantity: number
+          reference: string
+          status: string
+          total_ugx: number
+          updated_at: string
+          user_id: string
+        }
+        Insert: {
+          created_at?: string
+          customer_name: string
+          id?: string
+          item_name: string
+          quantity: number
+          reference: string
+          status?: string
+          total_ugx: number
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          created_at?: string
+          customer_name?: string
+          id?: string
+          item_name?: string
+          quantity?: number
+          reference?: string
+          status?: string
+          total_ugx?: number
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
+      seller_products: {
+        Row: {
+          category: string
+          created_at: string
+          id: string
+          name: string
+          price_ugx: number
+          status: string
+          stock: number
+          updated_at: string
+          user_id: string
+        }
+        Insert: {
+          category: string
+          created_at?: string
+          id?: string
+          name: string
+          price_ugx: number
+          status?: string
+          stock?: number
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          category?: string
+          created_at?: string
+          id?: string
+          name?: string
+          price_ugx?: number
+          status?: string
+          stock?: number
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
+      transport_bookings: {
+        Row: {
+          created_at: string
+          destination: string
+          fare_ugx: number
+          id: string
+          notes: string
+          passengers: number
+          pickup: string
+          reference: string
+          reserved_seats: number
+          status: string
+          transport_type: string
+          travel_date: string
+          travel_time: string
+          updated_at: string
+          user_id: string
+        }
+        Insert: {
+          created_at?: string
+          destination: string
+          fare_ugx: number
+          id?: string
+          notes?: string
+          passengers: number
+          pickup: string
+          reference: string
+          reserved_seats: number
+          status?: string
+          transport_type: string
+          travel_date: string
+          travel_time: string
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          created_at?: string
+          destination?: string
+          fare_ugx?: number
+          id?: string
+          notes?: string
+          passengers?: number
+          pickup?: string
+          reference?: string
+          reserved_seats?: number
+          status?: string
+          transport_type?: string
+          travel_date?: string
+          travel_time?: string
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
+      wallet_entries: {
+        Row: {
+          amount_ugx: number
+          category: string
+          created_at: string
+          entry_type: string
+          id: string
+          target_date: string | null
+          title: string
+          user_id: string
+        }
+        Insert: {
+          amount_ugx: number
+          category: string
+          created_at?: string
+          entry_type: string
+          id?: string
+          target_date?: string | null
+          title: string
+          user_id: string
+        }
+        Update: {
+          amount_ugx?: number
+          category?: string
+          created_at?: string
+          entry_type?: string
+          id?: string
+          target_date?: string | null
+          title?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
