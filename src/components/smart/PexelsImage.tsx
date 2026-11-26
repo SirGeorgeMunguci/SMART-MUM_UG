@@ -31,7 +31,7 @@ function findLocalPhoto(query: string) {
   return localPhotos.find(({ words }) => words.some((word) => normalized.includes(word))) ?? null
 }
 
-export function PexelsImage({ query, className = "", alt }: { query: string; className?: string; alt: string }) {
+export function PexelsImage({ query, className = "", alt, showCredit = true }: { query: string; className?: string; alt: string; showCredit?: boolean }) {
   const localPhoto = findLocalPhoto(query)
   const [photo, setPhoto] = useState<Photo | null>(localPhoto)
   const [failed, setFailed] = useState(false)
