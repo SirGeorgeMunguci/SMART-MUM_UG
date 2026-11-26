@@ -23,6 +23,7 @@ import {
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { getToolGuide } from "@/config/tool-content"
+import { getToolExtras, getToolImageQuery } from "@/config/tool-extras"
 import { PexelsImage } from "./PexelsImage"
 import { SectionHeading, ToolCard } from "./PageBlocks"
 

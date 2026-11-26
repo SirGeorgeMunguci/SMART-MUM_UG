@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { supabase } from "@/integrations/supabase/client"
 import { lovable } from "@/integrations/lovable"
+import { PexelsImage } from "@/components/smart/PexelsImage"
 
 const searchSchema = z.object({ mode: z.enum(["login", "signup"]).optional() })
 const credSchema = z.object({

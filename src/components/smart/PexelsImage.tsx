@@ -8,6 +8,10 @@ import motherDaughter from "@/assets/pexels/11277640.jpg.asset.json"
 import motherBaby from "@/assets/pexels/35139806.jpg.asset.json"
 import familyTwins from "@/assets/pexels/35747234.jpg.asset.json"
 import traditionalCouple from "@/assets/pexels/34736769.jpg.asset.json"
+import ambulanceNight from "@/assets/pexels/28123710.jpg.asset.json"
+import hospitalCare from "@/assets/pexels/19357673.jpg.asset.json"
+import babyProducts from "@/assets/pexels/4964280.jpg.asset.json"
+import sellerShop from "@/assets/pexels/20068076.jpg.asset.json"
 
 type Photo = { src: string; alt: string; photographer: string; photographerUrl: string }
 
