@@ -7,11 +7,8 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { supabase } from "@/integrations/supabase/client"
 import { lovable } from "@/integrations/lovable"
-import motherBaby from "@/assets/pexels/35139806.jpg.asset.json"
-import couplePregnant from "@/assets/pexels/7707312.jpg.asset.json"
+import { AuthSlides } from "@/components/smart/AuthSlides"
 
-const loginPhoto = { src: motherBaby.url, alt: "African mother holding her newborn baby", by: "sultan photography", credit: "https://www.pexels.com/photo/cultural-portrait-of-african-mother-and-baby-indoors-35139806/" }
-const signupPhoto = { src: couplePregnant.url, alt: "Happy expectant couple", by: "Hussein Altameemi", credit: "https://www.pexels.com/photo/happy-pregnant-black-woman-with-husband-sitting-near-building-7707312/" }
 
 const searchSchema = z.object({ mode: z.enum(["login", "signup"]).optional() })
 const credSchema = z.object({
@@ -85,17 +82,8 @@ function AuthPage() {
     } catch (err) { setError(friendly(err instanceof Error ? err.message : String(err))) }
   }
 
-  const photo = signup ? signupPhoto : loginPhoto
   return <section className="page-shell py-8 lg:py-12"><div className="grid overflow-hidden rounded-[2rem] border border-border bg-card shadow-xl lg:grid-cols-2">
-    <div className="relative min-h-[260px] lg:min-h-[640px]">
-      <img src={photo.src} alt={photo.alt} className="absolute inset-0 h-full w-full object-cover" />
-      <div className="absolute inset-0 bg-gradient-to-t from-plum/85 via-plum/20 to-transparent" />
-      <div className="absolute inset-x-0 bottom-0 p-6 text-primary-foreground lg:p-10">
-        <p className="text-xs font-extrabold uppercase tracking-[.14em] opacity-90">SMART MUM Uganda</p>
-        <p className="mt-2 font-display text-2xl font-extrabold leading-tight lg:text-4xl">{signup ? "Every great journey starts with a plan." : "Welcome back to your family space."}</p>
-        <a href={photo.credit} target="_blank" rel="noreferrer" className="mt-3 inline-block text-[11px] opacity-75 underline-offset-2 hover:underline">Photo by {photo.by} on Pexels</a>
-      </div>
-    </div>
+    <AuthSlides signup={signup} />
     <div className="flex items-center p-6 sm:p-10 lg:p-14"><div className="mx-auto w-full max-w-md">
       <span className="tool-icon"><Heart /></span>
       <p className="eyebrow">Your private family space</p>
